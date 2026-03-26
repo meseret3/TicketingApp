@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ticketingapp/base/bottom_nav_bar.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,13 +17,8 @@ class MyApp extends StatelessWidget {
        
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:  Scaffold(
-        appBar: AppBar(
-          backgroundColor: Colors.red,
-          title:Text("Flutter title"),
-        ),
-        body: Center(child: Text("Hello Flutter")),
-      )
+      home:  const BottomNavBar()
+
     );
   }
 }
